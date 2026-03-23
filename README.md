@@ -13,7 +13,7 @@ It helps identify pressures on ecosystems and the expansion of human-modified ar
 | Repository | Description |
 |------------|-------------|
 | [**Coverage**](https://github.com/mapbiomas/ecuador-coverage) | Scripts for classifying land use and land cover in Ecuador. Using Google Earth Engine, it applies the official MapBiomas mapping methodology. |
-| [**Deforestation**](https://github.com/mapbiomas/ecuador-water) | This repository describes the methodology used to generate annual vegetation and vegetation loss maps using MapBiomas Ecuador data. A time series (2001–2024) was also developed to analyze vegetation cover dynamics across the country. |
+| [**Deforestation**]((https://github.com/mapbiomas/ecuador-deforestation)) | This repository describes the methodology used to generate annual vegetation and vegetation loss maps using MapBiomas Ecuador data. A time series (2001–2024) was also developed to analyze vegetation cover dynamics across the country. |
 | [**Water**](https://github.com/mapbiomas/ecuador-water) | MapBiomas Agua aims to map surface water dynamics in the Pan-Amazon region on a monthly and annual basis between 1985 and 2024, facilitating its management through publicly available data.To obtain accurate results, the analysis relies on Landsat imagery processed in Google Earth Engine. |
 | [**Glacier**](https://github.com/mapbiomas/ecuador-glacier) | Glacier mapping is challenging due to limited accessibility, so satellite imagery is used for more accurate and reliable analysis. These ecosystems are also rapidly shrinking and are key indicators of climate change. |
 
@@ -27,7 +27,7 @@ Each repository includes its own detailed documentation. To run the scripts, you
 
 - Follow the instructions in each repository’s `README.md` file to set output paths and required modules  
 
-If you are not familiar with MapBiomas workflows, check the [official documentation](https://mapbiomas.org/en).
+If you are not familiar with MapBiomas workflows, check the [official documentation](https://ecuador.mapbiomas.org/en/home-english/).
 
 ## 📬 Contact
 
